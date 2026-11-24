@@ -4538,5 +4538,15 @@
         "drawSizeStr": "150",
         "drawSizeNum": 150,
         "drawCRS": 477
+    },
+    {
+        "drawNumber": "454",
+        "drawDate": "2026-11-23",
+        "drawDateFull": "November 23, 2026",
+        "drawDateTime": "November 23, 2026 at 12:52:16 UTC",
+        "drawName": "Provincial Nominee Program",
+        "drawSizeStr": "1,999",
+        "drawSizeNum": 1999,
+        "drawCRS": 673
     }
 ]
