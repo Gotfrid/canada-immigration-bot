@@ -1,12 +1,12 @@
 [
     {
-        "drawNumber": "455",
-        "drawDate": "2026-11-25",
-        "drawDateFull": "November 25, 2026",
-        "drawDateTime": "November 25, 2026 at 14:01:50 UTC",
-        "drawName": "French-Language proficiency 2026-Version 2",
-        "drawSizeStr": "6,000",
-        "drawSizeNum": 6000,
-        "drawCRS": 401
+        "drawNumber": "456",
+        "drawDate": "2026-11-26",
+        "drawDateFull": "November 26, 2026",
+        "drawDateTime": "November 26, 2026 at 12:52:00 UTC",
+        "drawName": "STEM occupations, 2026-Version 3",
+        "drawSizeStr": "600",
+        "drawSizeNum": 600,
+        "drawCRS": 547
     }
 ]
