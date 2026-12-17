@@ -4608,5 +4608,15 @@
         "drawSizeStr": "3,000",
         "drawSizeNum": 3000,
         "drawCRS": 424
+    },
+    {
+        "drawNumber": "461",
+        "drawDate": "2026-12-17",
+        "drawDateFull": "December 17, 2026",
+        "drawDateTime": "December 17, 2026 at 11:58:56 UTC",
+        "drawName": "Researchers with Canadian Work Experience, 2026-Version 2",
+        "drawSizeStr": "500",
+        "drawSizeNum": 500,
+        "drawCRS": 518
     }
 ]

@@ -1,15 +1,5 @@
 [
     {
-        "drawNumber": "411",
-        "drawDate": "2026-04-15",
-        "drawDateFull": "April 15, 2026",
-        "drawDateTime": "April 15, 2026 at 10:43:11 UTC",
-        "drawName": "French-Language proficiency 2026-Version 2",
-        "drawSizeStr": "4,000",
-        "drawSizeNum": 4000,
-        "drawCRS": 419
-    },
-    {
         "drawNumber": "412",
         "drawDate": "2026-04-27",
         "drawDateFull": "April 27, 2026",
@@ -498,5 +488,15 @@
         "drawSizeStr": "3,000",
         "drawSizeNum": 3000,
         "drawCRS": 424
+    },
+    {
+        "drawNumber": "461",
+        "drawDate": "2026-12-17",
+        "drawDateFull": "December 17, 2026",
+        "drawDateTime": "December 17, 2026 at 11:58:56 UTC",
+        "drawName": "Researchers with Canadian Work Experience, 2026-Version 2",
+        "drawSizeStr": "500",
+        "drawSizeNum": 500,
+        "drawCRS": 518
     }
 ]
